@@ -1,3 +1,20 @@
+## [1.455.0](https://github.com/wmfs/tymly-cardscript-sdk/compare/v1.454.0...v1.455.0) (2026-12-03)
+
+### New Feature(s) :rocket:
+
+* **(pin 262) crr dd:** [sc-34387] search phase 1 ([#1337](https://github.com/wmfs/tymly-cardscript-sdk/issues/1337)) ([71310a4](https://github.com/wmfs/tymly-cardscript-sdk/commit/71310a4f1835e6620931a7d8c995f0e623b257ae))
+
+### Build system dependencies :hammer:
+
+* **deps-dev:** update dependency @wmfs/tymly to v1.334.0 ([#1338](https://github.com/wmfs/tymly-cardscript-sdk/issues/1338)) ([69cfc65](https://github.com/wmfs/tymly-cardscript-sdk/commit/69cfc6529579584c64186bd2654c78a97c9ea506))
+* **deps-dev:** update dependency @wmfs/tymly-fastify-plugin to v1.141.0 ([#1334](https://github.com/wmfs/tymly-cardscript-sdk/issues/1334)) ([e75682c](https://github.com/wmfs/tymly-cardscript-sdk/commit/e75682c85fe397bd69d877a578a250a6eff48e75))
+* **deps-dev:** update dependency indexeddbshim to v19.0.8 ([#1333](https://github.com/wmfs/tymly-cardscript-sdk/issues/1333)) ([e7dc3d4](https://github.com/wmfs/tymly-cardscript-sdk/commit/e7dc3d43edbeccec32250c2c166e25e82569450b))
+
+### CICD Configuration Changes :construction_worker:
+
+* add tymly-ci commit check [sc-34622] ([bf0c6ff](https://github.com/wmfs/tymly-cardscript-sdk/commit/bf0c6ff9e911e003874a95448cfcb6371c64cda3))
+* use wmfs/tymly-ci@1 [sc-34622] ([#1336](https://github.com/wmfs/tymly-cardscript-sdk/issues/1336)) ([d8fcf7b](https://github.com/wmfs/tymly-cardscript-sdk/commit/d8fcf7b33bbff34508d8365bd757a51665ef7670))
+
 ## [1.454.0](https://github.com/wmfs/tymly-cardscript-sdk/compare/v1.453.0...v1.454.0) (2026-11-20)
 
 ### Build system dependencies :hammer:
