@@ -31,7 +31,7 @@
     "@wmfs/tymly": "1.334.0",
     "@wmfs/tymly-fastify-plugin": "1.141.0",
     "@wmfs/tymly-rbac-plugin": "1.37.0",
-    "@wmfs/tymly-solr-plugin": "2.63.0",
+    "@wmfs/tymly-solr-plugin": "2.64.0",
     "@wmfs/tymly-cardscript-plugin": "1.58.0",
     "babel-plugin-transform-es2015-destructuring": "6.23.0",
     "babel-plugin-transform-object-rest-spread": "6.26.0",
