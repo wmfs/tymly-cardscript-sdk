@@ -1,3 +1,11 @@
+## [1.456.0](https://github.com/wmfs/tymly-cardscript-sdk/compare/v1.455.0...v1.456.0) (2026-12-08)
+
+### Build system dependencies :hammer:
+
+* **deps-dev:** update dependency @wmfs/tymly-solr-plugin to v2.64.0 ([#1339](https://github.com/wmfs/tymly-cardscript-sdk/issues/1339)) ([c633fa5](https://github.com/wmfs/tymly-cardscript-sdk/commit/c633fa5b6f267b40539721e43401cfe72647cc78))
+* **deps-dev:** update dependency indexeddbshim to v19.0.9 ([#1340](https://github.com/wmfs/tymly-cardscript-sdk/issues/1340)) ([c99b74a](https://github.com/wmfs/tymly-cardscript-sdk/commit/c99b74a4ad9ce95c480cf03dc9e3bbb783cca042))
+* **deps:** update [@wmfs](https://github.com/wmfs) packages ([#1342](https://github.com/wmfs/tymly-cardscript-sdk/issues/1342)) ([26b9956](https://github.com/wmfs/tymly-cardscript-sdk/commit/26b99565deeabf7ffb9bde695c40ce5398c0a845))
+
 ## [1.455.0](https://github.com/wmfs/tymly-cardscript-sdk/compare/v1.454.0...v1.455.0) (2026-12-03)
 
 ### New Feature(s) :rocket:
