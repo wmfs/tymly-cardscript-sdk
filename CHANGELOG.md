@@ -1,3 +1,11 @@
+## [1.457.0](https://github.com/wmfs/tymly-cardscript-sdk/compare/v1.456.0...v1.457.0) (2026-12-10)
+
+### Build system dependencies :hammer:
+
+* **deps-dev:** update dependency cz-conventional-changelog to v6 ([#1344](https://github.com/wmfs/tymly-cardscript-sdk/issues/1344)) ([59bd230](https://github.com/wmfs/tymly-cardscript-sdk/commit/59bd23038ca807a41d30818b1b1577bcee6d2a7e))
+* **deps-dev:** update dependency semantic-release to v26 ([#1345](https://github.com/wmfs/tymly-cardscript-sdk/issues/1345)) ([9b1efee](https://github.com/wmfs/tymly-cardscript-sdk/commit/9b1efee61305389e78a77c3eea59e5c46d3eb8bc))
+* **deps:** update dependency axios to v1.22.0 ([#1341](https://github.com/wmfs/tymly-cardscript-sdk/issues/1341)) ([6b69c31](https://github.com/wmfs/tymly-cardscript-sdk/commit/6b69c31d7d55afb0722e7522229d24592f82df5c))
+
 ## [1.456.0](https://github.com/wmfs/tymly-cardscript-sdk/compare/v1.455.0...v1.456.0) (2026-12-08)
 
 ### Build system dependencies :hammer:
