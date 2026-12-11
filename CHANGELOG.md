@@ -1,3 +1,9 @@
+## [1.458.0](https://github.com/wmfs/tymly-cardscript-sdk/compare/v1.457.0...v1.458.0) (2026-12-11)
+
+### New Feature(s) :rocket:
+
+* export registerPlugin [sc-34960] ([#1346](https://github.com/wmfs/tymly-cardscript-sdk/issues/1346)) ([3312131](https://github.com/wmfs/tymly-cardscript-sdk/commit/33121310fc91ff54f57b950c63db9f768c060595))
+
 ## [1.457.0](https://github.com/wmfs/tymly-cardscript-sdk/compare/v1.456.0...v1.457.0) (2026-12-10)
 
 ### Build system dependencies :hammer:
