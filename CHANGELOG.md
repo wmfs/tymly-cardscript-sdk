@@ -1,3 +1,9 @@
+## [1.458.1](https://github.com/wmfs/tymly-cardscript-sdk/compare/v1.458.0...v1.458.1) (2026-12-11)
+
+### Bug Fix(es) :bug:
+
+* [sc-34960] pin the core cardscript releases with plugin support, so registerPlugin is exported ([#1347](https://github.com/wmfs/tymly-cardscript-sdk/issues/1347)) ([7e44ce3](https://github.com/wmfs/tymly-cardscript-sdk/commit/7e44ce300ac087c93f65bcebc5f757c6836daf78))
+
 ## [1.458.0](https://github.com/wmfs/tymly-cardscript-sdk/compare/v1.457.0...v1.458.0) (2026-12-11)
 
 ### New Feature(s) :rocket:
