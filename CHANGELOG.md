@@ -1,3 +1,9 @@
+## [1.460.0](https://github.com/wmfs/tymly-cardscript-sdk/compare/v1.459.0...v1.460.0) (2026-12-14)
+
+### Build system dependencies :hammer:
+
+* **deps:** update @wmfs/cardscript-to-quasar to 1.278.0 ([447db89](https://github.com/wmfs/tymly-cardscript-sdk/commit/447db893f8b13fd42b6c2a46052bd78111c4eb31))
+
 ## [1.459.0](https://github.com/wmfs/tymly-cardscript-sdk/compare/v1.458.1...v1.459.0) (2026-12-14)
 
 ### Build system dependencies :hammer:
