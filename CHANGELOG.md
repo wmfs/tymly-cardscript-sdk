@@ -1,3 +1,9 @@
+## [1.464.0](https://github.com/wmfs/tymly-cardscript-sdk/compare/v1.463.0...v1.464.0) (2026-12-15)
+
+### Build system dependencies :hammer:
+
+* **deps:** update [@wmfs](https://github.com/wmfs) deps ([6e269f9](https://github.com/wmfs/tymly-cardscript-sdk/commit/6e269f9ec41f0fbc925dcddecc654b1c1c77f47a))
+
 ## [1.463.0](https://github.com/wmfs/tymly-cardscript-sdk/compare/v1.462.0...v1.463.0) (2026-12-15)
 
 ### Build system dependencies :hammer:
