@@ -1,3 +1,13 @@
+## [1.478.0](https://github.com/wmfs/tymly-cardscript-sdk/compare/v1.477.0...v1.478.0) (2026-12-22)
+
+### New Feature(s) :rocket:
+
+* [sc-35263] Bump cardscript packages for Action.Execute lookups ([#1355](https://github.com/wmfs/tymly-cardscript-sdk/issues/1355)) ([5b76b75](https://github.com/wmfs/tymly-cardscript-sdk/commit/5b76b75cc7ae000feb54ffe255f5adf22156b049))
+
+### Build system dependencies :hammer:
+
+* **deps-dev:** update devdependencies (non-major) ([#1353](https://github.com/wmfs/tymly-cardscript-sdk/issues/1353)) ([f2df89c](https://github.com/wmfs/tymly-cardscript-sdk/commit/f2df89cbb3e39dd50c3885f8a865a26b2cd16acb))
+
 ## [1.477.0](https://github.com/wmfs/tymly-cardscript-sdk/compare/v1.476.0...v1.477.0) (2026-12-22)
 
 ### Build system dependencies :hammer:
