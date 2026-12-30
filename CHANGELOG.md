@@ -1,3 +1,13 @@
+## [1.480.0](https://github.com/wmfs/tymly-cardscript-sdk/compare/v1.479.0...v1.480.0) (2026-12-30)
+
+### New Feature(s) :rocket:
+
+* [sc-34906] Bump cardscript packages for ChoiceSet follow-ups ([#1358](https://github.com/wmfs/tymly-cardscript-sdk/issues/1358)) ([6656b23](https://github.com/wmfs/tymly-cardscript-sdk/commit/6656b2347c033659942c1a182ba91fcb4c1a3337))
+
+### Build system dependencies :hammer:
+
+* **deps:** update [@wmfs](https://github.com/wmfs) packages ([#1356](https://github.com/wmfs/tymly-cardscript-sdk/issues/1356)) ([ad529ba](https://github.com/wmfs/tymly-cardscript-sdk/commit/ad529bae811bfa8b522baed2c6185aa06426dd20))
+
 ## [1.479.0](https://github.com/wmfs/tymly-cardscript-sdk/compare/v1.478.0...v1.479.0) (2026-12-22)
 
 ### Build system dependencies :hammer:
