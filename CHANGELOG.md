@@ -1,3 +1,9 @@
+## [1.481.0](https://github.com/wmfs/tymly-cardscript-sdk/compare/v1.480.0...v1.481.0) (2026-12-30)
+
+### Build system dependencies :hammer:
+
+* **deps:** [sc-34883] Use the new cardscript releases ([#1359](https://github.com/wmfs/tymly-cardscript-sdk/issues/1359)) ([e397449](https://github.com/wmfs/tymly-cardscript-sdk/commit/e397449d30abb17867f1abb840bc5a96ef2597c4))
+
 ## [1.480.0](https://github.com/wmfs/tymly-cardscript-sdk/compare/v1.479.0...v1.480.0) (2026-12-30)
 
 ### New Feature(s) :rocket:
